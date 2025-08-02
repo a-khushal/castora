@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎙️ [Castora] – The Studio-Grade Browser Recording Platform
 
-## Getting Started
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-First, run the development server:
+[Castora] is a **Riverside.fm clone** — a browser-based platform to record, edit, and collaborate on **studio-quality podcasts and videos**, with local recording and progressive upload. Designed for creators, podcasters, and teams who demand professional-grade content without technical hassle.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- 🎥 **Local Audio & Video Recording** (no internet dropouts)
+- 📁 **Progressive Uploads** (resumable, chunked uploads)
+- 🎙️ **Separate Tracks per Participant**
+- ✂️ **AI-Powered Transcripts & Text-Based Editing**
+- 📹 **Clip Generator** for Social Media
+- 🌐 **Multi-Guest Studio Rooms** (WebRTC-based)
+- 🔒 **Cloud Storage Integration** (AWS S3/Supabase)
+- 🎛️ **Live Producer Dashboard** (Media Board, Overlays)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🧑‍💻 Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+| Frontend   | Backend        | Media Handling      | AI/Editing        | Storage      |
+|------------|----------------|--------------------|-------------------|--------------|
+| Next.js    | Node.js (Express/Next API routes) | MediaRecorder API | OpenAI Whisper API | S3/Supabase  |
+| TailwindCSS| WebSockets      | WebRTC (SFU - LiveKit/Mediasoup) | Custom NLP Tools   | Firebase (optional) |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📂 Folder Structure
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
