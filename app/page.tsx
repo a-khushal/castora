@@ -22,7 +22,7 @@ export default function Home() {
     <main className="container mx-auto px-4 py-8">
       <div className="text-center space-y-6">
         <h1 className="text-4xl font-bold">Welcome to Castora</h1>
-        
+
         {session && session.user ? (
           <div className="space-y-4">
             <p className="text-lg">Welcome back, {session.user.name}!</p>

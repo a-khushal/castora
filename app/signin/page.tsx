@@ -11,7 +11,7 @@ export default function SignInPage() {
         provider: 'google',
         callbackURL: '/dashboard',
         errorCallbackURL: '/auth/error',
-        newUserCallbackURL: '/welcome',
+        newUserCallbackURL: '/dashboard',
       });
     } catch (error) {
       console.error('Sign-in error:', error);
@@ -24,9 +24,9 @@ export default function SignInPage() {
         <div className="text-center">
           <h2 className="text-3xl font-bold">Sign in to Castora</h2>
         </div>
-        
+
         <div className="space-y-6">
-          <Button 
+          <Button
             onClick={handleGoogleSignIn}
             className="w-full flex items-center justify-center gap-2 py-6 text-base"
             variant="outline"

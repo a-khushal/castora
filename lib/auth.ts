@@ -12,7 +12,7 @@ export const auth = betterAuth({
     },
     baseURL: process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000",
     session: {
-        freshAge: 60 * 60 * 24 * 7, // 7 days
+        freshAge: 60 * 60 * 24 * 7,
     },
     callbacks: {
         session: ({ session, user }: { session: any; user: any }) => {

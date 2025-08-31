@@ -45,9 +45,9 @@ export function AppBar() {
         <div className="flex items-center space-x-4">
           <ThemeToggle />
           {session && session.user ? (
-            <Button 
+            <Button
               onClick={handleSignOut}
-              variant="outline" 
+              variant="outline"
               className='hover: cursor-pointer'
             >
               Sign Out
