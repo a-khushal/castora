@@ -10,11 +10,17 @@ export const auth = betterAuth({
             clientSecret: process.env.GOOGLE_CLIENT_SECRET!,
         },
     },
-    // Add base URL configuration
     baseURL: process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000",
-    // Add session configuration
     session: {
-        expiresIn: 60 * 60 * 24 * 7, // 7 days
+        freshAge: 60 * 60 * 24 * 7, // 7 days
+    },
+    callbacks: {
+        session: ({ session, user }: { session: any; user: any }) => {
+            if (session.user) {
+                session.user.id = user.id;
+            }
+            return session;
+        },
     },
 })
 
